@@ -2,14 +2,12 @@
 
 [![npm](https://img.shields.io/npm/v/benchfleet-mcp)](https://www.npmjs.com/package/benchfleet-mcp)
 
-**Let AI agents use your real Android phones, safely.** `benchfleet-mcp` connects Claude Code, Codex, Cursor, Claude
-Desktop and any other [MCP](https://modelcontextprotocol.io) client to [BenchFleet](https://benchfleet.com), the
-self-hosted control hub for real Android phones. The agent can list your phones, look at their screens, read the
-elements on them, tap, type, open apps and run your published workflows — only on the phones and with the actions
-you allow, with approvals for anything sensitive and every step in BenchFleet's audit log.
+**Let AI agents use real Android phones on your desk or in the cloud, safely.** BenchFleet offers one MCP server with two ways to connect:
 
-It is a thin connector: it forwards MCP messages to the BenchFleet app running on the same computer and reaches
-nothing else. The tools, the permissions and the phones are all in the app.
+1. **Cloud phones (nothing to install):** connect Claude, ChatGPT, Cursor, Claude Code or any MCP client straight to `https://benchfleet.com/api/mcp` and sign in on BenchFleet's consent page. Full guide: https://benchfleet.com/docs/cloud-phones-mcp.
+2. **Phones on your own desk (`npx -y benchfleet-mcp`):** connect your local MCP client to the [BenchFleet](https://benchfleet.com) desktop app running on the same computer. The agent can list your phones, look at their screens, read the elements on them, tap, type, open apps and run your published workflows — only on the phones and with the actions you allow, with approvals for anything sensitive and every step in BenchFleet's audit log.
+
+The npm package `benchfleet-mcp` is a thin local connector: it forwards MCP messages to the BenchFleet desktop app running on the same computer and reaches nothing else. The tools, the permissions and the phones are all in the app.
 
 ## Set up
 
