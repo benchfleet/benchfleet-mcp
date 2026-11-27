@@ -2,13 +2,27 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.jimbob1414/benchfleet",
   "title": "BenchFleet",
-  "description": "Let AI agents use your real Android phones safely, with permissions, approvals and an audit log.",
+  "description": "Let AI agents use Android phones on your desk or in the cloud, with approvals and audit logs.",
   "websiteUrl": "https://benchfleet.com/android-mcp-server",
   "repository": {
     "url": "https://github.com/benchfleet/benchfleet-mcp",
     "source": "github"
   },
-  "version": "1.0.4",
+  "version": "1.0.5",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://benchfleet.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional: \"Bearer bfm_...\", a token from your BenchFleet account page (AI assistants). Leave empty to sign in with OAuth instead.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
   "packages": [
     {
       "registryType": "npm",
