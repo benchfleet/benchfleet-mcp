@@ -4,6 +4,13 @@
   "title": "BenchFleet",
   "description": "Let AI agents use Android phones on your desk or in the cloud, with approvals and audit logs.",
   "websiteUrl": "https://benchfleet.com/android-mcp-server",
+  "icons": [
+    {
+      "src": "https://benchfleet.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/benchfleet/benchfleet-mcp",
     "source": "github"
